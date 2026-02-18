@@ -1,0 +1,29 @@
+.form-control{
+    padding: 20px;
+    margin-top: 20px;  
+}
+.contact-container {
+  width: 50% ;
+  margin: 50px auto;
+} 
+ @media (max-width: 992px) {
+  .contact-container {
+    width: 75%;
+  }
+}
+
+ .contact-btn{
+  padding: 10px 20px ;
+  display: flex;
+  justify-content: center;
+ }
+  @media (max-width: 576px) {
+  .contact-btn {
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+  }
+}
+.container h2{
+  text-align: center;
+}

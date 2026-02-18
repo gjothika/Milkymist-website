@@ -1,0 +1,70 @@
+
+.milky{
+    padding-left: 30px;
+}
+.nav-item{
+    padding: 5px 0px 5px 30px;
+}
+.btn{
+    background-color:  rgb(14, 14, 71);
+    color: white;
+    border-radius: 20px;
+}
+.update{
+    color:  rgb(14, 14, 71) ;
+    font-size: 64px;
+    text-align: center;
+    background-color:lab(96.34% 0.67 0.22);
+    padding-top: 20px;
+}
+.ethos{
+    color: 211E 57px;
+    padding: 30px 0px 10px 0px;
+    font-size: 64px;
+    text-align: center;
+    background-color:lab(96.34% 0.67 0.22);
+}
+.card1{
+  max-width: 320px;   
+  width: 100%;
+  margin: auto;       
+  border-radius: 50px;
+  background-color: white;
+  margin-top: 20px;
+}
+
+.d-block1{
+    border-radius: 50px;
+}
+.card-title{
+    color: rgb(14, 14, 71);
+    text-align: center;
+    padding: 10px;
+}
+.card-text{
+    text-align: center;
+    padding: 0px 0px 0px 10px;
+}
+.butto{
+    border-radius: 20px;
+    background-color:rgb(14, 14, 71) ;
+    color: white;
+    margin-left: 70px;
+    padding: 4px 40px 4px 40px;
+}
+.card-footer{
+    color: white;
+}
+ .d-block2{
+  display: block;
+  margin: 20px auto;
+}
+
+.row{
+background-color:lab(96.34% 0.67 0.22);
+ }
+.col1, .col2, .col3,
+.col4, .col5, .col6{
+  margin: 0px;
+}
+
